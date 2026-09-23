@@ -1,4 +1,4 @@
-Hello. In this guide, I will show you the changes in script_meu.h and script_menu.c to add sprites to the callback of dynmultichoice/dynmultistack. (Written for emerald expansion 1.15.1)
+Hello. In this guide, I will show you the changes in script_menu.h and script_menu.c to add sprites to the callback of dynmultichoice/dynmultistack. (Written for emerald expansion 1.15.1)
 
 <img width="240" height="160" alt="pokemon path dynmultichoice CBshowmon showcase" src="https://github.com/user-attachments/assets/2fabfd3f-58ea-414f-a93e-80896080d69a" />
 
