@@ -1,6 +1,8 @@
 Hello. In this guide, I will show you the changes in script_meu.h and script_menu.c to add sprites to the callback of dynmultichoice/dynmultistack. (Written for emerald expansion 1.15.1)
 
-Eg. In poryscript, using the DYN_MULTICHOICE_CB_SHOW_MON as the callback in dynmultistack
+<img width="240" height="160" alt="pokemon path dynmultichoice CBshowmon showcase" src="https://github.com/user-attachments/assets/2fabfd3f-58ea-414f-a93e-80896080d69a" />
+
+Code in poryscript, using the DYN_MULTICHOICE_CB_SHOW_MON as the callback in dynmultistack
 ```
 		dynmultipush("Bulbasaur", SPECIES_BULBASAUR)
 		dynmultipush("Charmander", SPECIES_CHARMANDER)
@@ -31,11 +33,11 @@ Eg. In poryscript, using the DYN_MULTICHOICE_CB_SHOW_MON as the callback in dynm
 		dynmultipush("Quaxly", SPECIES_QUAXLY)
 		dynmultistack(0, 0, TRUE, 6, FALSE, 0, DYN_MULTICHOICE_CB_SHOW_MON)
 ```
-<img width="240" height="160" alt="pokemon path dynmultichoice CBshowmon showcase" src="https://github.com/user-attachments/assets/2fabfd3f-58ea-414f-a93e-80896080d69a" />
 
 
+# How to do it:
 
-# In script_menu.h, add this line.
+## In script_menu.h, add this line.
 
 ```diff
 #define DYN_MULTICHOICE_CB_SHOW_ITEM  1
@@ -43,7 +45,7 @@ Eg. In poryscript, using the DYN_MULTICHOICE_CB_SHOW_MON as the callback in dynm
 #define DYN_MULTICHOICE_CB_NONE       255
 ```
 
-# In script_menu.c, add these lines.
+## In script_menu.c, add these lines.
 
 ```diff
 #include "constants/seagallop.h"
